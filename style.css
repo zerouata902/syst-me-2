@@ -344,3 +344,118 @@ body{font-family:var(--font);background:var(--bg);color:var(--text);direction:rt
   .stats-grid{grid-template-columns:1fr}
   .products-grid{grid-template-columns:repeat(2,1fr)}
 }
+:root {
+  /* 🎨 الألوان الأساسية */
+  --primary:#facc15;        /* أصفر */
+  --primary-dark:#eab308;
+  --primary-light:#fde047;
+
+  --success:#22c55e;
+  --danger:#ef4444;
+  --warning:#facc15;
+  --info:#0ea5e9;
+
+  /* 🎨 الخلفيات */
+  --bg:#ffffff;            /* أبيض */
+  --bg2:#ffffff;
+  --bg3:#f9fafb;
+
+  /* 🎨 السايدبار */
+  --sidebar-bg:#000000;    /* أسود */
+  --sidebar-text:#facc15;  /* أصفر */
+
+  /* 🎨 النصوص */
+  --text:#000000;          /* أسود */
+  --text2:#374151;
+  --text3:#9ca3af;
+
+  /* 🎨 borders & shadow */
+  --border:#e5e7eb;
+  --shadow:0 1px 3px rgba(0,0,0,.1);
+  --shadow-lg:0 10px 25px rgba(0,0,0,.15);
+
+  --radius:12px;
+  --radius-sm:8px;
+
+  --font:'Cairo',sans-serif;
+  --sidebar-w:240px;
+
+  --transition:all .25s ease;
+}
+
+/* 🌙 إذا بغيتي dark mode يبقى بنفس الهوية */
+.dark {
+  --bg:#111111;
+  --bg2:#1a1a1a;
+  --bg3:#222222;
+
+  --text:#ffffff;
+  --text2:#d1d5db;
+
+  --border:#333333;
+}
+
+/* 🔥 تعديلات إضافية باش يبان الثيم زوين */
+
+/* السايدبار */
+.sidebar {
+  background:#000;
+  color:#facc15;
+}
+
+/* الأزرار */
+.btn-primary {
+  background:#facc15;
+  color:#000;
+}
+.btn-primary:hover {
+  background:#eab308;
+}
+
+/* checkout */
+.btn-checkout {
+  background:#000;
+  color:#facc15;
+}
+.btn-checkout:hover {
+  background:#111;
+}
+
+/* product price */
+.product-price {
+  color:#000;
+  font-weight:900;
+}
+
+/* active buttons */
+.cat-btn.active,
+.sort-btn.active,
+.type-btn.active {
+  background:#facc15;
+  color:#000;
+  border-color:#facc15;
+}
+
+/* cart header */
+.cart-header {
+  background:#000;
+  color:#facc15;
+}
+
+/* badges */
+.featured-badge {
+  background:#facc15;
+  color:#000;
+}
+
+/* nav active */
+.nav-item.active {
+  background:#facc15;
+  color:#000;
+}
+
+/* hover */
+.nav-item:hover {
+  background:rgba(250,204,21,0.2);
+  color:#facc15;
+}
